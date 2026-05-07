@@ -4,10 +4,7 @@
     <em>Your AI barista that speaks fluent GaggiMate.</em>
   </p>
   <p align="center">
-    <a href="https://github.com/zsiddique/bean-whisperer/actions/workflows/ci.yml"><img src="https://github.com/zsiddique/bean-whisperer/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
-    <a href="https://github.com/zsiddique/bean-whisperer/actions/workflows/semgrep.yml"><img src="https://img.shields.io/badge/security-semgrep-blue" alt="Semgrep"></a>
-    <a href="https://github.com/zsiddique/bean-whisperer/actions/workflows/validate-skill.yml"><img src="https://github.com/zsiddique/bean-whisperer/actions/workflows/validate-skill.yml/badge.svg" alt="SKILL.md"></a>
-    <a href="https://clawhub.ai/zsiddique/bean-whisperer"><img src="https://img.shields.io/badge/ClawHub-bean--whisperer-orange" alt="ClawHub"></a>
+    <a href="https://clawhub.ai/carloshrdezc/bean-whisperer"><img src="https://img.shields.io/badge/ClawHub-bean--whisperer-orange" alt="ClawHub"></a>
     <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-green" alt="License: MIT"></a>
   </p>
 </p>
@@ -46,14 +43,14 @@
 ### ClawHub (Recommended)
 
 ```bash
-clawhub install bean-whisperer
+clawhub install carloshrdezc/bean-whisperer
 ```
 
 ### OpenClaw Workspace
 
 ```bash
 cd ~/.openclaw/workspace/skills
-git clone git@github.com:zsiddique/bean-whisperer.git
+git clone git@github.com:carloshrdezc/bean-whisperer.git
 ```
 
 ### Standalone
@@ -147,6 +144,14 @@ python3 scripts/gaggimate-ws.py get <id>                 # export profile JSON
 python3 scripts/gaggimate-ws.py delete <id>              # remove a profile
 ```
 
+### Bean Inventory
+
+```bash
+python3 scripts/gaggimate-ws.py beans list               # list all beans on machine
+python3 scripts/gaggimate-ws.py beans get <bean-id>      # get bean details
+python3 scripts/gaggimate-ws.py beans save <bean.json>  # save a new bean
+```
+
 ### Browse Discord Community Profiles
 
 ```bash
@@ -214,6 +219,7 @@ Pre-generated profiles in [`examples/`](examples/):
 - **[GaggiMate](https://gaggimate.eu/)** by Jokim Niebuhr — the firmware making this possible
 - **[Lance Hedrick](https://www.youtube.com/@LanceHedrick)** — espresso methodology and philosophy
 - **GaggiMate Discord community** — profile strategies and testing
+- **[Julian Leopold](https://github.com/julianleopold/)** — [gaggimate-mcp-python](https://github.com/julianleopold/gaggimate-mcp) (MCP server)
 
 ## License
 
